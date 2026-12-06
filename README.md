@@ -1,12 +1,13 @@
 # Problem 1 – High-Precision Bond Pricing Engine
 
+A deterministic, high-throughput bond pricing engine for the Yubi Engineering Campus Challenge. It validates term sheets, supports 7 day-count conventions and holiday-adjusted cash-flow schedules, prices bonds from a yield or a discount curve (clean, dirty and accrued), solves price to yield, computes duration, convexity and DV01, and models price elasticity of demand with an issuance price optimizer. A Decimal reference pricer and 88 automated tests back the results. It has a CLI and an optional web UI.
+
 ## Quick Start (One-Command Execution)
 
 Requires only Docker (Docker Desktop must be running). Run from the repository root:
 
 ```bash
 docker build -t yubi-bond . && docker run --rm yubi-bond
-```
 ```
 
 This builds the pinned Python `3.12.4-slim` image and runs the complete end-to-end sample pipeline (pricing, curve valuation, YTM round-trip solving, risk sensitivities, price-elasticity & issuance optimization, and the tiled 1M benchmark). It finishes in about 30 seconds with exit code `0`.
