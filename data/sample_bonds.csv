@@ -1,0 +1,11 @@
+bond_id,face_value,coupon_rate,frequency,issue_date,first_coupon_date,maturity_date,day_count,business_day_convention,holiday_calendar,settlement_lag,redemption_value,currency,compounding,end_of_month,settlement_date,ytm
+UST-5Y-PAR,100,0.05,Semi-Annual,2024-01-15,,2029-01-15,ACT/ACT ICMA,Modified Following,US_NY,2,100,USD,Periodic,true,2025-02-18,0.0500
+CORP-INR-10Y,1000,0.0745,Annual,2023-05-01,,2033-05-01,ACT/365 Fixed,Following,IN_MUM,2,1000,INR,Periodic,true,2025-02-18,0.0710
+STUB-SHORT-5Y,100,0.0625,Semi-Annual,2024-04-01,2024-07-15,2029-07-15,30/360 US,Modified Following,US_NY,2,100,USD,Periodic,true,2025-02-18,0.0585
+STUB-LONG-7Y,100,0.0550,Semi-Annual,2023-11-15,2024-07-15,2030-07-15,ACT/ACT ICMA,Modified Following,US_NY,2,100,USD,Periodic,true,2025-02-18,0.0560
+ZCB-3Y-DISC,1000,0.0,Zero,2024-02-15,,2027-02-15,ACT/365 Fixed,Following,US_NY,1,1000,USD,Semi-Annual,true,2025-02-18,0.0490
+QUART-30Y-LONG,100,0.0480,Quarterly,2020-02-29,,2050-02-28,30E/360,Modified Following,US_NY,2,100,USD,Periodic,true,2025-02-18,0.0540
+FINAL-PERIOD-6M,100,0.0600,Semi-Annual,2024-01-15,,2025-07-15,ACT/ACT ICMA,Unadjusted,NONE,0,100,USD,Periodic,true,2025-02-18,0.0475
+EURO-NEG-YIELD,100,0.0150,Annual,2021-06-30,,2028-06-30,30E/360 ISDA,Preceding,NONE,2,100,EUR,Periodic,true,2025-02-18,-0.0050
+MONTHLY-PREM,1000,0.0800,Monthly,2024-03-31,,2028-03-31,ACT/360,Modified Following,US_NY,2,1050,USD,Periodic,true,2025-02-18,0.0620
+ACT-ISDA-10Y,100,0.0525,Semi-Annual,2022-12-30,,2032-12-30,ACT/ACT ISDA,Modified Following,US_NY,2,100,USD,Continuous,true,2025-02-18,0.0510

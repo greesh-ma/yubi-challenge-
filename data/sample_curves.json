@@ -1,0 +1,15 @@
+{
+  "valuation_date": "2025-02-18",
+  "interpolation": "linear_zero",
+  "compounding": "Continuous",
+  "day_count": "ACT/365 Fixed",
+  "zero_rates": [
+    {"tenor": 0.25, "rate": 0.0425},
+    {"tenor": 0.50, "rate": 0.0440},
+    {"tenor": 1.00, "rate": 0.0460},
+    {"tenor": 2.00, "rate": 0.0485},
+    {"tenor": 5.00, "rate": 0.0520},
+    {"tenor": 10.0, "rate": 0.0560},
+    {"tenor": 30.0, "rate": 0.0595}
+  ]
+}

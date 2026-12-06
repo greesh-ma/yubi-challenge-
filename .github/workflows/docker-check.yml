@@ -1,0 +1,10 @@
+name: docker-check
+on: [push, workflow_dispatch]
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build --no-cache -t yubi-bond .
+      - run: docker run --rm yubi-bond
+      - run: docker run --rm yubi-bond pytest -q
