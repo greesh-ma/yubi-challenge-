@@ -1,7 +1,11 @@
-Header: Problem 1 – High-Precision Bond Pricing Engine
+Submission Header: Problem 1 – High-Precision Bond Pricing Engine
+
 Candidate Name: Gorle Greeshma
-Institution & Roll Identifier: VIT AP University| 23BCE9908
+
+Institution & Roll Identifier: VIT AP University | 23BCE9908
+
 GitHub Repository Link: https://github.com/greesh-ma/yubi-challenge-
+
 Target Commit Hash: 83a9e7801f5c8453700f3f293fed0449def5e4a4
 
 ## 1. Problem Definition
